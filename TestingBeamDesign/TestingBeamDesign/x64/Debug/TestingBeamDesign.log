@@ -1,0 +1,9 @@
+﻿   Qt/MSBuild: 3.4.1.0
+   Qt: 6.9.1
+  uic MainWindow.ui
+  BeamViewModel.cpp
+  MainWindow.cpp
+  main.cpp
+  moc_BeamViewModel.cpp
+  moc_MainWindow.cpp
+  TestingBeamDesign.vcxproj -> C:\Users\DonnellGrantham\OneDrive - Graitec\Desktop\Learning\TestingBeamDesign\x64\Debug\TestingBeamDesign.exe
